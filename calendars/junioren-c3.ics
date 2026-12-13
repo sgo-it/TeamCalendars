@@ -2,12 +2,12 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:Kreisfreundschaftsspiele – Kunstrasenplatz\, SV Schriesheim KR\nAdresse: Wiesenweg 30\, 69198 Schriesheim\nGPS: 49.4758096\, 8.6570795\nGoogle Maps: https://maps.google.com/?q=49.4758096\,8.6570795\nApple Maps: https://maps.apple.com/?q=49.4758096\,8.6570795
-DTEND:20270220T121500Z
-LOCATION:Wiesenweg 30\, 69198 Schriesheim
-DTSTART:20270220T104500Z
-SUMMARY:J-C3: SV Schriesheim 2 - SG Oftersheim 3
-UID:46223392-4608-4537-96f2-7c603483bb95@4622.org
+DESCRIPTION: – Kunstrasenplatz\, SG Oftersheim KR\nAdresse: Hockenheimer Str. 1a\, 68723 Oftersheim\nGPS: 49.3595141\, 8.5817419\nGoogle Maps: https://maps.google.com/?q=49.3595141\,8.5817419\nApple Maps: https://maps.apple.com/?q=49.3595141\,8.5817419
+DTEND:20251120T233000Z
+LOCATION:Hockenheimer Str. 1a\, 68723 Oftersheim
+DTSTART:20251120T220000Z
+SUMMARY:J-C3: SG Oftersheim 3 (Flex) - VfB Gartenstadt 3 Flex
+UID:c6735002-321d-4501-b9a3-b2ceb82fdbcf@c673.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION: – Kunstrasenplatz\, Waldstadion Hockenheim\nAdresse: Waldstraße 3\, 68766 Hockenheim\nGPS: 49.3207249\, 8.5630825\nGoogle Maps: https://maps.google.com/?q=49.3207249\,8.5630825\nApple Maps: https://maps.apple.com/?q=49.3207249\,8.5630825
@@ -15,14 +15,14 @@ DTEND:20250926T233000Z
 LOCATION:Waldstraße 3\, 68766 Hockenheim
 DTSTART:20250926T220000Z
 SUMMARY:J-C3: FV 08 Hockenheim (Flex) - SG Oftersheim 3 (Flex)
-UID:5c2c8eaf-f9de-4de1-a4cf-b42d21c4534c@5c2c.org
+UID:a74cc0cb-f38c-409b-a276-95dd162b0a02@a74c.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION: – Kunstrasenplatz\, SG Oftersheim KR\nAdresse: Hockenheimer Str. 1a\, 68723 Oftersheim\nGPS: 49.3595141\, 8.5817419\nGoogle Maps: https://maps.google.com/?q=49.3595141\,8.5817419\nApple Maps: https://maps.apple.com/?q=49.3595141\,8.5817419
-DTEND:20251120T233000Z
-LOCATION:Hockenheimer Str. 1a\, 68723 Oftersheim
-DTSTART:20251120T220000Z
-SUMMARY:J-C3: SG Oftersheim 3 (Flex) - VfB Gartenstadt 3 Flex
-UID:c5f43aa9-10f4-49d7-838c-03e8c6ad0a54@c5f4.org
+DESCRIPTION:Kreisfreundschaftsspiele – Kunstrasenplatz\, SV Schriesheim KR\nAdresse: Wiesenweg 30\, 69198 Schriesheim\nGPS: 49.4758096\, 8.6570795\nGoogle Maps: https://maps.google.com/?q=49.4758096\,8.6570795\nApple Maps: https://maps.apple.com/?q=49.4758096\,8.6570795
+DTEND:20270220T121500Z
+LOCATION:Wiesenweg 30\, 69198 Schriesheim
+DTSTART:20270220T104500Z
+SUMMARY:J-C3: SV Schriesheim 2 - SG Oftersheim 3
+UID:824ea3b1-3b76-4226-992e-3991916af923@824e.org
 END:VEVENT
 END:VCALENDAR
